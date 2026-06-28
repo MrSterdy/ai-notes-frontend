@@ -1,6 +1,9 @@
 <script setup lang="ts">
+import { Toaster } from '@/components/ui/sonner'
+import 'vue-sonner/style.css'
 </script>
 
 <template>
-  <div>Привет, мир!</div>
+  <RouterView />
+  <Toaster rich-colors close-button position="top-right" />
 </template>
